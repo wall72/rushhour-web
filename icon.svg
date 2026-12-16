@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#E3F2FD"/>
+  <rect x="56" y="56" width="400" height="400" rx="28" fill="#ffffff" stroke="#1565c0" stroke-width="14"/>
+  <g stroke="rgba(21,101,192,0.25)" stroke-width="4">
+    <path d="M122 56v400M189 56v400M256 56v400M322 56v400M389 56v400"/>
+    <path d="M56 122h400M56 189h400M56 256h400M56 322h400M56 389h400"/>
+  </g>
+  <rect x="66" y="66" width="114" height="48" rx="16" fill="#1e88e5" stroke="rgba(0,0,0,0.35)" stroke-width="6"/>
+  <rect x="332" y="66" width="48" height="181" rx="16" fill="#43a047" stroke="rgba(0,0,0,0.35)" stroke-width="6"/>
+  <rect x="66" y="332" width="48" height="114" rx="16" fill="#fb8c00" stroke="rgba(0,0,0,0.35)" stroke-width="6"/>
+  <rect x="199" y="332" width="181" height="48" rx="16" fill="#8e24aa" stroke="rgba(0,0,0,0.35)" stroke-width="6"/>
+  <rect x="66" y="199" width="114" height="48" rx="16" fill="#e53935" stroke="#7f0000" stroke-width="7"/>
+  <rect x="108" y="208" width="30" height="30" rx="7" fill="rgba(255,255,255,0.8)"/>
+  <path d="M392 223h44m0 0-18-16m18 16-18 16" fill="none" stroke="#e53935" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
